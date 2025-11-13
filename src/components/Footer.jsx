@@ -7,14 +7,14 @@ const Footer = () => {
         {/* Brand + Subscribe */}
         <div>
           <h1 className="text-2xl font-semibold mb-3">
-            Mint <span className="text-purple-500">Nfts</span>
+            Mint <span className="text-[#b226E4]">Nfts</span>
           </h1>
           <p className="text-sm mb-6">
             Get the latest Mint Nft’s updates
           </p>
 
           {/* Email Input */}
-          <div className="flex items-center bg-[#0D0D0D] rounded-full overflow-hidden border border-[#B226E4]/50 w-full max-w-xs">
+          <div className="flex items-center bg-[#0D0D0D] rounded-full overflow-hidden border border-[#b226E4]/50 w-full max-w-xs">
             <input
               type="email"
               placeholder="Your email"
@@ -71,7 +71,7 @@ const Footer = () => {
 
       {/* Bottom line */}
       <div className="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-400">
-        Designed by Lois Dagana
+        copyright © 2025 Mint Nfts. All rights reserved.
       </div>
     </footer>
   );
